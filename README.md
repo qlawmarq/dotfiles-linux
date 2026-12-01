@@ -58,6 +58,7 @@ Common configurations are managed in [dotfiles-common](https://github.com/qlawma
 | --------------- | -------------------------------------------------- |
 | **common/tmux** | Cross-platform tmux configuration                  |
 | **common/claude** | Claude Code settings and Claude-only skills |
+| **common/codex** | Codex CLI settings and shared apply/backup scripts |
 
 ### Platform-Specific Modules
 
@@ -68,7 +69,7 @@ Common configurations are managed in [dotfiles-common](https://github.com/qlawma
 | **tmux**        | tmux setup (uses common/tmux)                 |
 | **dotfiles**    | Shell configurations (.bashrc, .profile)      |
 | **git**         | Git configuration + SSH key setup             |
-| **codex**       | Codex CLI                                     |
+| **codex**       | Codex CLI and settings (uses common/codex) |
 | **vscode**      | VS Code settings and extensions               |
 | **claude-code** | Claude Code setup: CLI, settings, skills, MCP (uses common/claude) |
 
